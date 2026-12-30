@@ -6,14 +6,15 @@ ruby file: '.ruby-version' unless defined?(Appraisal)
 
 gemspec
 
-gem 'appraisal'
-gem 'bundler'
+gem 'irb'
 gem 'rake'
 gem 'rspec'
+gem 'bundler'
 gem 'rubocop'
-gem 'rubocop-packaging'
-gem 'rubocop-performance'
+gem 'webmock'
+gem 'appraisal'
+gem 'simplecov'
 gem 'rubocop-rake'
 gem 'rubocop-rspec'
-gem 'simplecov'
-gem 'webmock'
+gem 'rubocop-packaging'
+gem 'rubocop-performance'
